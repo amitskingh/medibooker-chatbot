@@ -1,0 +1,19 @@
+fastapi
+uvicorn[standard]
+
+# LangChain ecosystem
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+
+# Vector DB
+faiss-cpu
+
+# Embeddings backend
+sentence-transformers
+
+# Misc
+python-dotenv
+pydantic
